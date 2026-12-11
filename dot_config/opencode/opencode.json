@@ -52,6 +52,11 @@
                 "url": "https://vir-info-broker.feedgen.dev.rnc-feeds.dowjones.io/mcp",
                 "disabled": true
             },
+            "nonprod-schema-validator": {
+                "type": "remote",
+                "url": "https://vir-schema-validator.feedgen.dev.rnc-feeds.dowjones.io/mcp",
+                "disabled": true
+            },
             "staging-diff-manager": {
                 "type": "remote",
                 "url": "https://vir-diff-manager.feedgen.stg.rnc-feeds.dowjones.io/mcp",
@@ -72,6 +77,11 @@
                 "url": "https://vir-info-broker.feedgen.stg.rnc-feeds.dowjones.io/mcp",
                 "disabled": true
             },
+            "staging-schema-validator": {
+                "type": "remote",
+                "url": "https://vir-schema-validator.feedgen.stg.rnc-feeds.dowjones.io/mcp",
+                "disabled": true
+            },
             "prod-diff-manager": {
                 "type": "remote",
                 "url": "https://vir-diff-manager.feedgen.rnc-feeds.dowjones.io/mcp",
@@ -90,6 +100,11 @@
             "prod-info-broker": {
                 "type": "remote",
                 "url": "https://vir-info-broker.feedgen.rnc-feeds.dowjones.io/mcp",
+                "disabled": true
+            },
+            "prod-schema-validator": {
+                "type": "remote",
+                "url": "https://vir-schema-validator.feedgen.rnc-feeds.dowjones.io/mcp",
                 "disabled": true
             },
             "dmi": {
